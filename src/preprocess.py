@@ -5,6 +5,7 @@ def load_data(path):
     return data
 
 
+# Cleaning Data
 def clean_data(df):
     df = df.dropna()
 
